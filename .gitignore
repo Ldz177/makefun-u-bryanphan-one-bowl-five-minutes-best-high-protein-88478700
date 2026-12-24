@@ -1,2 +1,14 @@
-dev/
+# Python bytecode caches
 __pycache__/
+*.py[cod]
+
+# Local development scratch (drafts, experiments) — never submitted
+dev/
+
+# Grader output when running main.py locally
+output/
+
+# Editor / OS noise
+.DS_Store
+.idea/
+.vscode/
